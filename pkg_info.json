@@ -1,0 +1,8 @@
+{
+  "filename": "BSgenome.Carietinum.NCBI.v1_1.0.0.tar.gz",
+  "maintainer": "Jose V. Die <jose.die@uco.es>",
+  "package": "BSgenome.Carietinum.NCBI.v1",
+  "source_ver": "src/contrib/BSgenome.Carietinum.NCBI.v1_1.0.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/BSgenome.Carietinum.NCBI.v1_1.0.0.tar.gz",
+  "version": "1.0.0"
+}
